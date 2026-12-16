@@ -1,4 +1,3 @@
-## See Also ##
+# sebastianheath.com
 
-* http://isaw.nyu.edu/people/faculty/sebastian-heath
-* http://nyu.academia.edu/SebastianHeath
+Personal academic site for Sebastian Heath, served by GitHub Pages from `index.html` (single file, no build step).
